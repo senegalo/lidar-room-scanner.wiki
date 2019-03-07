@@ -5,7 +5,7 @@
 First of all i would strongly suggest that you watch [this](https://www.youtube.com/watch?v=LXURLvga8bQ) video first it will explain how the servo works and basically will describe the problems i faced.
 
 ## the TowerPro Analogue SG90
-The servos i am using currently are super cheap *analogue* micro servos with *plastic gears* from a company called Tower 
+The servos i am using currently are super cheap **analogue** micro servos with **plastic gears** from a company called Tower 
 Pro. You can more information about those servos [here](http://www.towerpro.com.tw/product/sg90-analog/).
 
 <img src="http://www.towerpro.com.tw/wp-content/uploads/2014/08/SG90-1B.jpg" height="300">
@@ -36,3 +36,6 @@ To avoid falling in the dead band when we are scaning instead of moving the serv
 
 As an example imagine the movement of the horizontal servo to scan from 0 to 180. The old way was to iterate from 0 to 180 `(0,1,2,3,4,5,6 .... 180)`. The new way would be to start from 0 and move 10 degrees at a time then come back to 1 and so on so having something like `(0,10,20,30 ... 180,1,11,21.. 171,2,12 etc..)` this will make sure that we are always moving far away outside the dead band every single time.
 
+### New Digital Metal Gear Servos
+
+In case none of the above actually made a difference i can move to more high end servos like the [Dynamixel AX-12A](https://www.trossenrobotics.com/dynamixel-ax-12-robot-actuator.aspx). Those servos are used in robot arms and the are supposed to be very accurate. It will also mean that we will have to design a new mount but that i will cover in another page.
