@@ -4,5 +4,5 @@ The ultimate goal is to create a point cloud of a room. Point clouds are basical
 
 ### Description of the parts
 
-* The 2 axis piece of shit !
+* [2 Axis Piece of shit](https://github.com/senegalo/lidar-room-scanner/wiki/2-Axis-Piece-of-Shit)
 
